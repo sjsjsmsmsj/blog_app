@@ -1,0 +1,13 @@
+<%= form_with model: @article do |form| %>
+  <div>
+    <%= form.label :title, "Tiêu đề" %>
+    <%= form.text_field :title %>
+  </div>
+
+  <div>
+    <%= form.label :content, "Nội dung" %>
+    <%= form.text_area :content %>
+  </div>
+
+  <%= form.submit "Lưu" %>
+<% end %>
